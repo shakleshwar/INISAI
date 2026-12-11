@@ -1,43 +1,59 @@
+<img src="assets/inisai-icon.png" alt="INISAI app icon" width="96">
+
 # INISAI
 
-**Your music, in one place.** INISAI brings online discovery and your own local library together in a music player built for Android, Windows, and the web.
-
-This repository is the **official home for INISAI downloads and release notes**. Application source code is maintained privately and is not included here.
+**Your music, in one place.** INISAI brings online discovery and your own local songs together in an Android music player.
 
 ## Download
 
-Go to [Releases](https://github.com/shakleshwar/INISAI/releases) and choose the latest stable version for your device. There is no downloadable release yet; this page will be updated when the first signed build is ready.
+**Latest stable release: [INISAI 1.0 for Android](https://github.com/shakleshwar/INISAI/releases/tag/v1.0)**
 
-| Platform | Release file | Status |
-| --- | --- | --- |
-| Android | `INISAI-android-<versionCode>.apk` | Coming with the first signed release |
-| Windows | Installer or portable `.exe` | Planned |
+Download **`INISAI-android-1.apk`** from the release's **Assets** section. The APK supports Android 8.0 and later. See [all releases](https://github.com/shakleshwar/INISAI/releases) for release notes and future versions.
 
-Only download files attached to releases in this repository. Release files are listed under **Assets** on each release page.
+This repository contains official downloads and documentation. It does not contain the application source code. Windows and web installers are not currently distributed here.
 
-## What INISAI offers
+## What you can do
 
-- Discover songs, artists, albums, and curated music collections.
-- Play local audio files with their available title, artist, album, and cover metadata.
-- Manage liked songs, playlists, and the playback queue.
-- View synchronized lyrics when a matching lyric source is available.
-- Use Android notification controls and background playback.
-- Listen to local music when an internet connection is unavailable.
+- Explore songs, artists, albums, and curated selections.
+- Add local audio files and use available embedded artwork and metadata.
+- Keep liked songs, playlists, and a playback queue.
+- Follow synchronized lyrics when a matching source is available.
+- Use notification controls and continue listening in the background on Android.
+- Play local music without an internet connection.
 
-Online discovery, streaming, artwork, and lyrics depend on network access and third-party services. Their availability may vary by song and region.
+Online discovery, streaming, artwork, and lyrics depend on third-party services and may vary by track and region.
 
 ## Install on Android
 
-1. Download the APK from the latest stable release on this page.
-2. Open the downloaded file on your phone and follow Android's install prompts.
-3. If Android asks for permission to install from your browser or file manager, enable it for that app and continue.
+1. Open the [latest release](https://github.com/shakleshwar/INISAI/releases/latest) on your phone and download the APK under **Assets**.
+2. Open the downloaded APK. If Android asks, allow your browser or file manager to install apps, then confirm the installation.
+3. For later versions, use **Settings → App updates** in INISAI or install a newer APK from this repository.
 
-To update, open **Settings → App updates** in INISAI. The app checks this repository for a newer stable Android release. You can also download a newer APK here and install it over the existing app. Updates must be signed with the same key as the installed version.
+### Moving from an earlier preview build
 
-## Release notes and support
+The earlier, larger preview APK used a different signing key. Android cannot install INISAI 1.0 over that build. Uninstall the preview app first, including any copy in a Secure folder or separate phone profile, then install the signed APK above. **Uninstalling removes INISAI's app data**, such as its local library records, liked songs, playlists, and settings. Music files stored outside the app remain on your device.
 
-Each release page describes what changed, known issues, and the download files. For a problem or feature suggestion, use [Issues](https://github.com/shakleshwar/INISAI/issues) and include your app version, device, and steps to reproduce. Avoid posting personal files or private data.
+INISAI 1.0 is the first release signed with the key intended for future updates. Later APKs can update it in place when they use the same package ID and signing key and have a higher version code.
 
-## Project information
+<details>
+<summary>Verify the Android 1.0 download</summary>
 
-INISAI is developed by Saras Shakleshwar. This public repository distributes app releases and documentation. It does not contain the application source or a hosted music service.
+The official `INISAI-android-1.apk` has SHA-256:
+
+```text
+59DB21519DC88F0A6861B7ED50754C80C104948EC3214395E9E856DBCAB2F861
+```
+
+Its signing certificate has SHA-256:
+
+```text
+0382BBECD85DB65C744FC1135A301461B32D2940E01EF0E66FD7C38580F2643D
+```
+
+</details>
+
+## Help and feedback
+
+For a problem or feature suggestion, [open an issue](https://github.com/shakleshwar/INISAI/issues). Include the app version, phone model, Android version, and steps to reproduce the problem. Please do not attach personal music files or private data.
+
+INISAI is developed by Saras Shakleshwar.
