@@ -6,7 +6,7 @@
 
 ## Download
 
-**Latest stable release: [INISAI 1.4 for Android](https://github.com/shakleshwar/INISAI/releases/tag/v1.4)**
+**Latest stable release: [INISAI 1.6 for Android](https://github.com/shakleshwar/INISAI/releases/tag/v1.6)**
 
 Download **`INISAI-android-1.apk`** from the release's **Assets** section. The APK supports Android 8.0 and later. See [all releases](https://github.com/shakleshwar/INISAI/releases) for release notes and future versions.
 
@@ -36,9 +36,9 @@ The earlier, larger preview APK used a different signing key. Android cannot ins
 INISAI 1.4 release signed with the key intended for future updates. Later APKs can update it in place when they use the same package ID and signing key and have a higher version code.
 
 <details>
-<summary>Verify the Android 1.4 download</summary>
+<summary>Verify the Android 1.6 download</summary>
 
-The official `INISAI-android-4.apk` has SHA-256:
+The official `INISAI-android-6.apk` has SHA-256:
 
 ```text
 59DB21519DC88F0A6861B7ED50754C80C104948EC3214395E9E856DBCAB2F861
