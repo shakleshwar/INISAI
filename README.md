@@ -6,7 +6,7 @@
 
 ## Download
 
-**Latest stable release: [INISAI 1.6 for Android](https://github.com/shakleshwar/INISAI/releases/tag/v1.6)**
+**Latest stable release: [INISAI 1.7 for Android](https://github.com/shakleshwar/INISAI/releases/tag/v1.7)**
 
 Download **`INISAI-android-1.apk`** from the release's **Assets** section. The APK supports Android 8.0 and later. See [all releases](https://github.com/shakleshwar/INISAI/releases) for release notes and future versions.
 
